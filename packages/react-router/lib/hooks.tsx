@@ -904,7 +904,6 @@ export function useRoutesImpl(
             navigator.encodeLocation
               ? navigator.encodeLocation(
                   match.pathname
-                    .replace(/%/g, "%25")
                     .replace(/\?/g, "%3F")
                     .replace(/#/g, "%23"),
                 ).pathname
@@ -922,7 +921,6 @@ export function useRoutesImpl(
                   navigator.encodeLocation
                     ? navigator.encodeLocation(
                         match.pathnameBase
-                          .replace(/%/g, "%25")
                           .replace(/\?/g, "%3F")
                           .replace(/#/g, "%23"),
                       ).pathname
